@@ -21,6 +21,7 @@
    16. Responsividade — celulares
    17. Responsividade — celulares estreitos
    18. Acessibilidade — movimento reduzido
+   19. Scroll reveal (animações ao rolar)
 ========================================================== */
 
 
@@ -66,9 +67,42 @@
     box-sizing: border-box;
 }
 
+/* Rolagem suave, já descontando a altura do cabeçalho fixo */
+
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: var(--altura-cabecalho);
     -webkit-text-size-adjust: 100%;
+
+    /* Barra de rolagem nas cores do site (Firefox e Chrome) */
+    scrollbar-color: var(--cor-verde) var(--cor-creme-escuro);
+}
+
+/* Cor do texto selecionado */
+
+::selection {
+    background-color: #EBC8B9;  /* terracota bem suave */
+    color: var(--cor-marrom);
+}
+
+/* Na seção escura (Diferenciais) e nos blocos verdes, a seleção inverte */
+
+.diferenciais ::selection,
+.contato-info ::selection,
+.frase-acolhimento ::selection {
+    background-color: var(--cor-terracota);
+    color: var(--cor-creme);
+}
+
+/* Cursor de digitação e checkbox/radio nas cores do site */
+
+input,
+textarea {
+    caret-color: var(--cor-terracota);
+}
+
+:root {
+    accent-color: var(--cor-terracota);
 }
 
 body {
@@ -3468,11 +3502,75 @@ summary:focus-visible {
         scroll-behavior: auto;
     }
 
+    .js [data-reveal] {
+        opacity: 1 !important;
+        translate: none !important;
+        scale: none !important;
+    }
+
     *,
     *::before,
     *::after {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
+    }
+}
+
+
+/* ==========================================================
+   19. SCROLL REVEAL
+   Os elementos com o atributo data-reveal surgem suavemente
+   ao entrar na tela. Variações:
+   data-reveal            → sobe
+   data-reveal="esquerda" → vem da esquerda
+   data-reveal="direita"  → vem da direita
+   data-reveal="zoom"     → cresce levemente
+   Usa "translate" e "scale" (e não "transform") para não
+   conflitar com os efeitos de hover dos cards.
+========================================================== */
+
+.js [data-reveal] {
+    opacity: 0;
+    translate: 0 32px;
+
+    transition:
+        opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+        translate 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+        scale 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--reveal-atraso, 0ms);
+
+    will-change: opacity, translate;
+}
+
+.js [data-reveal="esquerda"] {
+    translate: -40px 0;
+}
+
+.js [data-reveal="direita"] {
+    translate: 40px 0;
+}
+
+.js [data-reveal="zoom"] {
+    translate: 0 24px;
+    scale: 0.96;
+}
+
+.js [data-reveal].visivel {
+    opacity: 1;
+    translate: none;
+    scale: none;
+}
+
+/* No celular o deslocamento é menor, para ficar mais delicado */
+
+@media (max-width: 700px) {
+    .js [data-reveal] {
+        translate: 0 22px;
+    }
+
+    .js [data-reveal="esquerda"],
+    .js [data-reveal="direita"] {
+        translate: 0 22px;
     }
 }

@@ -32,6 +32,9 @@
     >
 
     <link rel="stylesheet" href="styles/style.css">
+
+    <!-- Ativa as animações de revelação (sem JavaScript, o conteúdo aparece normalmente) -->
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 
 <body>
@@ -95,25 +98,25 @@
 
             <div class="hero-texto">
 
-                <p class="subtitulo">
+                <p class="subtitulo" data-reveal>
                     Terapia online
                     <span aria-hidden="true">•</span>
                     Atendimento personalizado
                 </p>
 
-                <h1>
+                <h1 data-reveal>
                     Você também
                     <br>
                     merece ser
                     <span>cuidado(a).</span>
                 </h1>
 
-                <p class="descricao">
+                <p class="descricao" data-reveal>
                     Um espaço de escuta, acolhimento e autoconhecimento
                     para cuidar de você e das suas relações.
                 </p>
 
-                <div class="botoes-hero">
+                <div class="botoes-hero" data-reveal>
 
                     <a
                         href="https://wa.me/5541996908648?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20as%20sess%C3%B5es%20de%20terapia."
@@ -132,7 +135,7 @@
 
                 </div>
 
-                <ul class="hero-diferenciais">
+                <ul class="hero-diferenciais" data-reveal>
 
                     <li class="hero-diferencial">
                         <span class="diferencial-icone" aria-hidden="true">✳</span>
@@ -162,13 +165,13 @@
 
             </div>
 
-            <div class="hero-visual">
+            <div class="hero-visual" data-reveal="direita">
 
                 <div class="hero-foto-fundo" aria-hidden="true"></div>
 
                 <div class="hero-imagem">
                     <img
-                        src="images/perfil7.png"
+                        src="images/perfil1.jpeg"
                         alt="Sheyla Rocha, terapeuta"
                         fetchpriority="high"
                     >
@@ -199,7 +202,7 @@
 
         <section id="para-voce" class="identificacao">
 
-            <div class="identificacao-cabecalho">
+            <div class="identificacao-cabecalho" data-reveal>
 
                 <p class="etiqueta">Talvez você esteja vivendo isso</p>
 
@@ -219,37 +222,37 @@
 
             <ul class="identificacao-lista">
 
-                <li class="identificacao-item">
+                <li class="identificacao-item" data-reveal>
                     <span class="identificacao-icone" aria-hidden="true">✳</span>
                     <h3>Ansiedade e preocupação constantes</h3>
                     <p>Pensamentos acelerados, dificuldade para desligar e a sensação de que algo sempre pode dar errado.</p>
                 </li>
 
-                <li class="identificacao-item">
+                <li class="identificacao-item" data-reveal>
                     <span class="identificacao-icone" aria-hidden="true">✧</span>
                     <h3>Sobrecarga e esgotamento</h3>
                     <p>Dar conta de tudo e de todos, enquanto as próprias necessidades ficam sempre para depois.</p>
                 </li>
 
-                <li class="identificacao-item">
+                <li class="identificacao-item" data-reveal>
                     <span class="identificacao-icone" aria-hidden="true">♡</span>
                     <h3>Conflitos no relacionamento</h3>
                     <p>Distanciamento, discussões repetitivas e a dificuldade de se sentir ouvido(a) por quem está ao lado.</p>
                 </li>
 
-                <li class="identificacao-item">
+                <li class="identificacao-item" data-reveal>
                     <span class="identificacao-icone" aria-hidden="true">❋</span>
                     <h3>Autoestima e autocobrança</h3>
                     <p>Uma voz interna exigente, medo de errar e dificuldade de reconhecer o próprio valor.</p>
                 </li>
 
-                <li class="identificacao-item">
+                <li class="identificacao-item" data-reveal>
                     <span class="identificacao-icone" aria-hidden="true">◌</span>
                     <h3>Mudanças, perdas e recomeços</h3>
                     <p>Términos, lutos, mudanças de fase ou de cidade, e momentos em que o chão parece sair do lugar.</p>
                 </li>
 
-                <li class="identificacao-item">
+                <li class="identificacao-item" data-reveal>
                     <span class="identificacao-icone" aria-hidden="true">❀</span>
                     <h3>Desejo de se conhecer melhor</h3>
                     <p>Entender seus padrões, suas escolhas e o que realmente importa para você.</p>
@@ -257,7 +260,7 @@
 
             </ul>
 
-            <p class="identificacao-fechamento">
+            <p class="identificacao-fechamento" data-reveal>
                 Se você se reconheceu em algum desses pontos, a terapia pode ser
                 um bom lugar para começar.
                 <a href="#atendimentos">Veja como posso te ajudar <span aria-hidden="true">↓</span></a>
@@ -274,14 +277,14 @@
 
             <div class="como-ajudar-conteudo">
 
-                <p class="etiqueta">Como posso te ajudar</p>
+                <p class="etiqueta" data-reveal>Como posso te ajudar</p>
 
-                <h2>
+                <h2 data-reveal>
                     Um espaço para
                     <span>cuidar de você.</span>
                 </h2>
 
-                <p class="subtitulo-ajuda">
+                <p class="subtitulo-ajuda" data-reveal>
                     Cada pessoa tem uma história única. A terapia é um espaço
                     de escuta, acolhimento e reflexão para compreender suas
                     experiências e construir novas formas de lidar com a vida.
@@ -289,7 +292,7 @@
 
                 <div class="servicos-lista">
 
-                    <article class="servicos">
+                    <article class="servicos" data-reveal>
 
                         <div class="servico-topo">
                             <span class="servico-numero">01</span>
@@ -318,7 +321,7 @@
 
                     </article>
 
-                    <article class="servicos">
+                    <article class="servicos" data-reveal>
 
                         <div class="servico-topo">
                             <span class="servico-numero">02</span>
@@ -350,7 +353,7 @@
 
             </div>
 
-            <div class="como-ajudar-visual">
+            <div class="como-ajudar-visual" data-reveal="direita">
 
                 <div class="imagem-moldura">
                     <img
@@ -382,13 +385,14 @@
 
         <section id="sobre" class="sobre">
 
-            <div class="sobre-visual">
+            <div class="sobre-visual" data-reveal="esquerda">
 
                 <div class="sobre-fundo" aria-hidden="true"></div>
 
                 <div class="sobre-imagem">
+                    <!-- Dica: se tiver uma segunda foto, troque aqui (ex.: images/perfil2.jpeg) -->
                     <img
-                        src="images/perfil8.png"
+                        src="images/perfil1.jpeg"
                         alt="Retrato de Sheyla Rocha"
                         loading="lazy"
                     >
@@ -402,7 +406,7 @@
 
             </div>
 
-            <div class="sobre-texto">
+            <div class="sobre-texto" data-reveal="direita">
 
                 <p class="etiqueta">Sobre mim</p>
 
@@ -472,7 +476,7 @@
 
         <section id="diferenciais" class="diferenciais">
 
-            <div class="diferenciais-cabecalho">
+            <div class="diferenciais-cabecalho" data-reveal>
 
                 <p class="etiqueta etiqueta-clara">Por que escolher este espaço</p>
 
@@ -491,25 +495,25 @@
 
             <ul class="diferenciais-lista">
 
-                <li class="diferencial-card">
+                <li class="diferencial-card" data-reveal>
                     <span class="diferencial-numero">01</span>
                     <h3>Escuta sem julgamentos</h3>
                     <p>Aqui você pode ser quem é. Suas questões são acolhidas com respeito, sem rótulos e sem pressa.</p>
                 </li>
 
-                <li class="diferencial-card">
+                <li class="diferencial-card" data-reveal>
                     <span class="diferencial-numero">02</span>
                     <h3>Online e flexível</h3>
                     <p>Sessões por videochamada, com horário agendado, de onde você estiver e sem tempo perdido no trânsito.</p>
                 </li>
 
-                <li class="diferencial-card">
+                <li class="diferencial-card" data-reveal>
                     <span class="diferencial-numero">03</span>
                     <h3>Sigilo e ética</h3>
                     <p>O que é compartilhado nas sessões é tratado com total confidencialidade e responsabilidade profissional.</p>
                 </li>
 
-                <li class="diferencial-card">
+                <li class="diferencial-card" data-reveal>
                     <span class="diferencial-numero">04</span>
                     <h3>Um processo só seu</h3>
                     <p>Nada de roteiro pronto: o acompanhamento respeita a sua história, o seu momento e os seus objetivos.</p>
@@ -520,7 +524,7 @@
 
             <!-- Como começar -->
 
-            <div class="passos">
+            <div class="passos" data-reveal>
 
                 <h3 class="passos-titulo">Como começar</h3>
 
@@ -562,7 +566,7 @@
 
         <section id="depoimentos" class="depoimentos">
 
-            <div class="depoimentos-cabecalho">
+            <div class="depoimentos-cabecalho" data-reveal>
 
                 <p class="etiqueta">Depoimentos</p>
 
@@ -581,7 +585,7 @@
             <div class="depoimentos-lista">
 
                 <!-- Depoimento 1 -->
-                <figure class="depoimento">
+                <figure class="depoimento" data-reveal>
 
                     <span class="depoimento-aspas" aria-hidden="true">“</span>
 
@@ -619,7 +623,7 @@
                 </figure>
 
                 <!-- Depoimento 2 -->
-                <figure class="depoimento">
+                <figure class="depoimento" data-reveal>
 
                     <span class="depoimento-aspas" aria-hidden="true">“</span>
 
@@ -654,7 +658,7 @@
                 </figure>
 
                 <!-- Depoimento 3 -->
-                <figure class="depoimento">
+                <figure class="depoimento" data-reveal>
 
                     <span class="depoimento-aspas" aria-hidden="true">“</span>
 
@@ -688,7 +692,7 @@
                 </figure>
 
                 <!-- Depoimento 4 -->
-                <figure class="depoimento">
+                <figure class="depoimento" data-reveal>
 
                     <span class="depoimento-aspas" aria-hidden="true">“</span>
 
@@ -736,7 +740,7 @@
 
         <section id="duvidas" class="faq">
 
-            <div class="faq-cabecalho">
+            <div class="faq-cabecalho" data-reveal>
 
                 <p class="etiqueta">Perguntas frequentes</p>
 
@@ -764,7 +768,7 @@
 
             <div class="faq-lista">
 
-                <details class="faq-item" open>
+                <details class="faq-item" data-reveal open>
                     <summary>Como funciona a terapia online?</summary>
                     <div class="faq-resposta">
                         <p>
@@ -776,7 +780,7 @@
                     </div>
                 </details>
 
-                <details class="faq-item">
+                <details class="faq-item" data-reveal>
                     <summary>A terapia online funciona tão bem quanto a presencial?</summary>
                     <div class="faq-resposta">
                         <p>
@@ -789,7 +793,7 @@
                     </div>
                 </details>
 
-                <details class="faq-item">
+                <details class="faq-item" data-reveal>
                     <summary>Preciso estar passando por uma crise para começar?</summary>
                     <div class="faq-resposta">
                         <p>
@@ -802,7 +806,7 @@
                     </div>
                 </details>
 
-                <details class="faq-item">
+                <details class="faq-item" data-reveal>
                     <summary>Quanto tempo dura o processo terapêutico?</summary>
                     <div class="faq-resposta">
                         <p>
@@ -814,7 +818,7 @@
                     </div>
                 </details>
 
-                <details class="faq-item">
+                <details class="faq-item" data-reveal>
                     <summary>Como funciona a terapia de casal?</summary>
                     <div class="faq-resposta">
                         <p>
@@ -827,7 +831,7 @@
                     </div>
                 </details>
 
-                <details class="faq-item">
+                <details class="faq-item" data-reveal>
                     <summary>O que eu falar nas sessões fica em sigilo?</summary>
                     <div class="faq-resposta">
                         <p>
@@ -840,7 +844,7 @@
                     </div>
                 </details>
 
-                <details class="faq-item">
+                <details class="faq-item" data-reveal>
                     <summary>Qual é o valor e a frequência das sessões?</summary>
                     <div class="faq-resposta">
                         <p>
@@ -852,7 +856,7 @@
                     </div>
                 </details>
 
-                <details class="faq-item">
+                <details class="faq-item" data-reveal>
                     <summary>E se eu estiver passando por uma emergência?</summary>
                     <div class="faq-resposta">
                         <p>
@@ -874,7 +878,7 @@
              8. CONTATO / AGENDAMENTO
         ========================================= -->
 
-        <section id="contato" class="contato">
+        <section id="contato" class="contato" data-reveal="zoom">
 
             <div class="contato-info">
 
@@ -1017,7 +1021,7 @@
 
     <footer class="rodape">
 
-        <div class="rodape-conteudo">
+        <div class="rodape-conteudo" data-reveal>
 
             <div class="rodape-marca">
                 <a href="#inicio" class="logo" aria-label="Voltar ao início">
@@ -1193,6 +1197,57 @@
             verificarDepoimentos();
             window.addEventListener('load', verificarDepoimentos);
             window.addEventListener('resize', verificarDepoimentos);
+
+            /* Scroll reveal: elementos com data-reveal aparecem ao rolar */
+            const elementosReveal = document.querySelectorAll('[data-reveal]');
+            const reduzirMovimento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+            function finalizarReveal(el) {
+                /* Remove o atributo depois da animação, para não interferir
+                   nos efeitos de hover dos cards */
+                el.removeAttribute('data-reveal');
+                el.classList.remove('visivel');
+                el.style.removeProperty('--reveal-atraso');
+            }
+
+            function revelar(el) {
+                el.classList.add('visivel');
+                el.addEventListener('transitionend', function aoTerminar(evento) {
+                    if (evento.target !== el || evento.propertyName !== 'opacity') return;
+                    el.removeEventListener('transitionend', aoTerminar);
+                    finalizarReveal(el);
+                });
+                /* Garantia caso o transitionend não dispare */
+                setTimeout(function () { finalizarReveal(el); }, 2000);
+            }
+
+            if (reduzirMovimento || !('IntersectionObserver' in window)) {
+                elementosReveal.forEach(finalizarReveal);
+            } else {
+                /* Efeito cascata: irmãos com data-reveal entram um após o outro */
+                elementosReveal.forEach(function (el) {
+                    const irmaos = Array.prototype.filter.call(el.parentElement.children, function (filho) {
+                        return filho.hasAttribute('data-reveal');
+                    });
+                    const posicao = irmaos.indexOf(el);
+                    el.style.setProperty('--reveal-atraso', Math.min(posicao * 90, 450) + 'ms');
+                });
+
+                const observador = new IntersectionObserver(function (entradas) {
+                    entradas.forEach(function (entrada) {
+                        if (!entrada.isIntersecting) return;
+                        revelar(entrada.target);
+                        observador.unobserve(entrada.target);
+                    });
+                }, {
+                    rootMargin: '0px 0px -8% 0px',
+                    threshold: 0.08
+                });
+
+                elementosReveal.forEach(function (el) {
+                    observador.observe(el);
+                });
+            }
 
             /* Ano atual no rodapé */
             document.getElementById('ano-atual').textContent = new Date().getFullYear();
